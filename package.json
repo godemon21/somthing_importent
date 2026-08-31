@@ -1,0 +1,17 @@
+{
+  "name": "somthing-importent",
+  "version": "1.0.0",
+  "description": "Love Forever - A beautiful love animation webpage",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "animation",
+    "love",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT"
+}
